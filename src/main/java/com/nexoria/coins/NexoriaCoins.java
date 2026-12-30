@@ -27,7 +27,7 @@ public class NexoriaCoins {
 
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> NEXORIA_TAB =
             TABS.register("nexoria_tab", () -> CreativeModeTab.builder()
-                    .title(Component.literal("N Coins")) 
+                    .title(Component.literal("N-Coin")) 
                     .icon(() -> NEXORIA_COIN.get().getDefaultInstance())
                     .displayItems((parameters, output) ->
                             output.accept(NEXORIA_COIN.get()))
